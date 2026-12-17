@@ -1,0 +1,26 @@
+name: validate
+
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.8
+  - pip
+  - numpy=1.23.5
+  - scipy=1.10.1
+  - cython
+  - setuptools
+  - pip:
+      - librosa==0.8.0
+      - torch==1.10.2
+      - torchaudio==0.10.2
+      - torchcrepe
+      - tqdm
+      - pysptk
+      - pytest
+      - pytest-runner
+      - fastdtw
+      - pesq
+      - auraloss
